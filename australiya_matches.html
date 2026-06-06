@@ -1,0 +1,999 @@
+<!DOCTYPE html>
+<!-- saved from url=(0040)https://www.howstat.com/Cricket/Home.asp -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<!-- Google tag (gtag.js) -->
+<script async="" src="./australiya_matches_files/js"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-7VZJDLTMY1');
+</script>
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1, user-scalable=0, shrink-to-fit=0">
+<meta name="google-site-verification" content="Z-jT2-G0-ehzPfVR5Y2A6Ib7n-6Qf3HxGVt3SVaJciQ">
+<meta name="msvalidate.01" content="8D404489F59B2984894B89526DA20F6F">
+<title>HowSTAT: The Cricket Statisticians</title>
+<meta name="description" content="HowSTAT provides a comprehensive collection of statistics for international cricket in all forms, as well as the Indian Premier League.">
+
+<script type="text/javascript">
+<!--
+/*
+function checkCookie()
+{
+	var NewPageViewed = new Date(getCookie("PageViewed"));
+	var NewPageDate = document.getElementById("NewPageDate").innerHTML;
+	var Year = NewPageDate.substr(NewPageDate.length - 4);
+	var Day = NewPageDate.substr(4, 2);
+	var Month = monthStrToNum(NewPageDate.substr(0, 3));
+	var LastUpdate = new Date(Year, Month, Day);
+
+	setTimeout("setGreen()", 6000);
+	if (LastUpdate.valueOf() > NewPageViewed.valueOf())
+	{
+		document.getElementById("blink").style.color = "red";
+		for(var i=500; i < 6500; i=i+900)
+		{
+			setTimeout("hide()",i);
+			setTimeout("show()",i+450);
+		}
+	}
+}
+
+// blink "on" state
+function show()
+{
+	if (document.getElementById)
+	{
+		document.getElementById("blink").style.visibility = "visible";
+	}
+}
+
+function setGreen()
+{
+	document.getElementById("blink").style.color = "green";
+}
+
+// blink "off" state
+function hide()
+{
+	if (document.getElementById)
+	{
+		document.getElementById("blink").style.visibility = "hidden";
+	}
+}
+
+function monthStrToNum(monthStr)
+{
+	return new Date(monthStr + " 01, 2000").getMonth();
+}
+
+function getCookie(cname)
+{
+	var name = cname + "=";
+	var DefaultDate = new Date(2000, 1, 1);
+	var decodedCookie = decodeURIComponent(document.cookie);
+	var ca = decodedCookie.split(';');
+	for (var i = 0; i < ca.length; i++)
+	{
+		var c = ca[i];
+		while (c.charAt(0) == ' ')
+		{
+			c = c.substring(1);
+		}
+		if (c.indexOf(name) == 0)
+		{
+			return c.substring(name.length, c.length);
+		}
+	}
+	return DefaultDate;
+}
+*/
+function ButtonRight_Click() {
+	document.getElementById('horizontal-snap').scrollLeft += 825;
+}
+
+function ButtonLeft_Click() {
+	document.getElementById('horizontal-snap').scrollLeft -= 825;
+}
+
+//-->
+</script>
+<link rel="stylesheet" href="./australiya_matches_files/howstat_20260130.css"></head>
+
+
+
+<body marginheight="0" marginwidth="0" onload="checkCookie()">
+<style>
+.ScorecardBox
+{
+    margin: 2px 0 0 0;
+    border: 1px #000 solid;
+    border-radius: 6px;
+    padding: 3px 2px 1px 1px;
+		background-color: #CFE7E2   /* #e3fbe9; */
+    width: 265px;
+    height: 132px;
+}
+.ScorecardFooter
+{
+	float: left;
+	height: 30px;
+	display: inline-flex;
+  font-weight: normal;
+  font-size: 10px;
+  color: black;
+  font-family: verdana, arial, helvetica, sans-serif;
+	padding: 3px 3px 0px 3px;
+}
+.ScorecardSeries
+{
+	float: left;
+	height: 14px;
+	display: inline;
+  font-weight: bold;
+  font-size: 9px;
+  color: black;
+  font-family: verdana, arial, helvetica, sans-serif;
+	text-align: center;
+	padding: 3px 3px 0px 3px;
+	margin: 0 0 0 3px;
+	border: 1px #bbb solid;
+}
+.ScorecardTeam
+{
+	height: 28px;
+  font-weight: normal;
+  font-size: 10px;
+  color: black;
+  font-family: verdana, arial, helvetica, sans-serif;
+	padding: 1px 1px 0px 5px;
+}
+
+.ScorecardHeader
+{
+	height: 18px;
+  font-weight: bold;
+  font-size: 10px;
+  color: black;
+  font-family: verdana, arial, helvetica, sans-serif;
+	padding: 1px 3px 0px 3px;
+}
+
+.SeriesBanner
+{
+	POSITION: relative;
+	LEFT: 0px;
+	TOP: 0px;
+  HEIGHT: 21px;
+	WIDTH: 100%;
+  BACKGROUND-COLOR: #FFECEC;
+}
+
+.horizontal-snap {
+  margin: 0 auto;
+  display: grid;
+  grid-auto-flow: column;
+  gap: 10px;
+  height: 145px;
+  padding: 2px 0 0 0;
+  width: 842px;
+  overflow-y: auto;
+  overscroll-behavior-x: contain;
+  scroll-snap-type: x mandatory;
+	background-color: #e3fbe9;
+
+  scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none;  /* Internet Explorer 10+ */
+	scroll-behavior: smooth;
+}
+
+.horizontal-snap > a {
+  scroll-snap-align: left;
+}
+
+.horizontal-snap div {
+  width: 265px;
+  max-width: none;
+  object-fit: contain;
+}
+
+
+.horizontal-snap::-webkit-scrollbar
+{
+  width: 0;
+  height: 0;
+}
+
+A:hover
+{
+  text-decoration: none;
+}
+.LinkRed
+{
+    COLOR: red;
+    TEXT-DECORATION: none;
+    BORDER-BOTTOM: 1px dotted #000000;
+}
+</style>
+<div>
+  <!-- scroll page to top when tab selected -->
+<script type="text/javascript">
+	function onTabSelect(index, targetElm, tabberId) {
+		document.body.scrollTop = document.documentElement.scrollTop = 0;
+	}		
+//-->
+</script>
+<style>
+.MenuBar-Outer
+{
+	background-color: #000;
+	position: fixed;
+	top: 0px;
+	left: 0px;
+	height: 70px;
+	width: 100%;
+	z-index: 99;
+}
+.MenuBar-Inner
+{
+	background-color: #000;
+	position: relative;
+	width: 100%;
+	top: 0px;
+	left: 100px;
+}
+.MenuBar-Item {
+  overflow: visible;
+  background-color: #000;
+}
+.MenuBar-Item a {
+  float: left;
+  font-size: 14px;
+  color: white;
+  text-align: center;
+  padding: 26px 10px;
+	height: 18px;
+  text-decoration: none;
+}
+.MenuBar-Item a:hover, .MenuBar-Dropdown:hover .DropdownButton {
+  background-color: #777;
+	cursor: pointer;
+}
+.MenuBar-Dropdown {
+  float: left;
+  overflow: hidden;
+}
+.MenuBar-Dropdown .DropdownButton {
+  font-size: 14px;  
+  border: none;
+  outline: none;
+  color: white;
+  padding: 26px 16px;
+  background-color: inherit;
+  font-family: inherit;
+  margin: 0;
+}
+.MenuBar-Dropdown-Item {
+  display: none;
+  position: absolute;
+  background-color: #000;
+	min-width: 160px;
+  z-index: 1;
+}
+.MenuBar-Dropdown-Item a {
+  float: none;
+  color: #fff;
+  padding: 3px 16px;
+  text-decoration: none;
+  display: block;
+  text-align: left;
+}
+.MenuBar-Dropdown-Item a:hover {
+	background-color: #777;
+}
+.MenuBar-Dropdown:hover .MenuBar-Dropdown-Item {
+  display: block;
+}
+</style>
+<link rel="stylesheet" href="./australiya_matches_files/all.css">
+<div class="MenuBar-Outer">
+	<a href="https://www.howstat.com/Cricket/home.asp" title="Home"><img src="./australiya_matches_files/HOWSTAT_80 x 60.jpg" border="0" alt="Home" style="position: absolute; top: 5px; left: 5px"></a>	
+	<div class="MenuBar-Inner">
+		<div class="MenuBar-Item">
+			<a href="https://www.howstat.com/Cricket/Statistics/Players/PlayerMenu.asp">Players</a>
+			<a href="https://www.howstat.com/Cricket/Statistics/Series/SeriesListMenu.asp">Series</a>
+			<a href="https://www.howstat.com/Cricket/Statistics/Matches/MatchListMenu.asp">Matches</a>
+			<div class="MenuBar-Dropdown">
+				<button class="DropdownButton">Statistics 
+					<i class="fa fa-caret-down"></i>
+				</button>
+				<div class="MenuBar-Dropdown-Item">
+					<div class="Spacer2">&nbsp;</div>
+					<a href="https://www.howstat.com/Cricket/Statistics/AllRounders/AllRoundersMenu.asp">All Rounders</a>
+					<a href="https://www.howstat.com/Cricket/Statistics/Batting/BattingMenu.asp">Batting</a>
+					<a href="https://www.howstat.com/Cricket/Statistics/Bowling/BowlingMenu.asp">Bowling</a>
+					<a href="https://www.howstat.com/Cricket/Statistics/Captaincy/CaptaincyMenu.asp">Captaincy</a>
+					<a href="https://www.howstat.com/Cricket/Statistics/Countries/CountryList.asp">Countries</a>
+					<a href="https://www.howstat.com/Cricket/Statistics/Dismissals/DismissalMenu.asp">Dismissals</a>
+					<a href="https://www.howstat.com/Cricket/Statistics/Fielding/FieldingMenu.asp">Fielding</a>
+					<a href="https://www.howstat.com/Cricket/Statistics/Grounds/GroundMenu.asp">Grounds</a>
+					<a href="https://www.howstat.com/Cricket/Statistics/IPL/IPLMenu.asp">Indian Premier League</a>
+					<a href="https://www.howstat.com/Cricket/Statistics/Matches/MatchMenu.asp">Matches</a>
+					<a href="https://www.howstat.com/Cricket/Statistics/Players/PlayerMenu.asp#tests">Players</a>
+					<a href="https://www.howstat.com/Cricket/Statistics/Series/SeriesMenu.asp">Series</a>
+					<a href="https://www.howstat.com/Cricket/Statistics/WicketKeeping/WicketKeepingMenu.asp">Wicket Keeping</a>
+					<a href="https://www.howstat.com/Cricket/Statistics/WorldCup/WorldCupMenu.asp">World Cup</a> 
+					<a href="https://www.howstat.com/Cricket/Statistics/WSC/WSCMenu.asp">World Series Cricket</a>
+					<a href="https://www.howstat.com/Cricket/Statistics/Misc/MiscMenu.asp">Other...</a>
+					<div class="Spacer2">&nbsp;</div>
+					<a href="https://www.howstat.com/Cricket/WhatsNew.asp">New and Updated Pages</a>
+					<div class="Spacer9">&nbsp;</div>
+				</div>
+			</div>	
+			<div class="MenuBar-Dropdown">
+				<button class="DropdownButton">Milestones 
+					<i class="fa fa-caret-down"></i>
+				</button>
+				<div class="MenuBar-Dropdown-Item">
+					<div class="Spacer2">&nbsp;</div>
+					<a href="https://www.howstat.com/Cricket/Milestones.asp">Approaching Milestones</a>
+					<a href="https://www.howstat.com/Cricket/RecentRecords.asp">Recent Achievements</a>
+					<div class="Spacer9">&nbsp;</div>
+				</div>
+			</div>	
+			<div class="MenuBar-Dropdown">
+				<button class="DropdownButton">Ratings
+					<i class="fa fa-caret-down"></i>
+				</button>
+				<div class="MenuBar-Dropdown-Item">
+					<div class="Spacer2">&nbsp;</div>
+					<a href="https://www.howstat.com/Cricket/Statistics/WorldXI.asp">World XI (Test)</a>
+					<a href="https://www.howstat.com/Cricket/Statistics/WorldXI_ODI.asp">World XI (ODI)</a>
+					<a href="https://www.howstat.com/Cricket/Statistics/WorldXI_T20.asp">World XI (T20)</a>
+					<a href="https://www.howstat.com/Cricket/Statistics/TopTen.asp">Top Ten (Test)</a>
+					<a href="https://www.howstat.com/Cricket/Statistics/TopTen_ODI.asp">Top Ten (ODI)</a>
+					<a href="https://www.howstat.com/Cricket/Statistics/TopTen_T20.asp">Top Ten (T20)</a>
+					<div class="Spacer9">&nbsp;</div>
+				</div>
+			</div>	
+			<a href="https://www.howstat.com/Cricket/Search.asp">Search</a>
+			<a href="https://www.howstat.com/Cricket/Quiz/Quiz.asp">Quiz</a>
+		</div>
+	</div>
+</div>
+</div>
+
+<div style="position: absolute; top: 50px; left: 5px; width: 880px">
+	<img src="./australiya_matches_files/howstat-com.gif" border="0" width="223" height="48" style="position: absolute; top: 30px; left: 3px;">
+
+<!--
+	<div style="position: absolute; left: 720px; top: 25px; font-size: 11pt; color: red">
+		<div class="Spacer6">&nbsp;</div>
+		<a class="LinkNormal" href="https://www.flashscore.co.uk/cricket/" target="External"><b>Live Cricket Scores</b></a>
+	</div>
+-->
+	<div style="position: relative; top: 107px; left: 5px; width: 350px; font-weight: bold; font-size: 10pt; color: green">
+		Last Updated: Jun 4 2026
+	</div>
+
+	<!-- start top right corner -->
+		<!-- -->
+		<!-- -->
+		<!-- -->
+	<!-- end top right corner -->
+
+<!-- Start Scorecard Banner -->
+<div style="position: absolute; left: 5px; top: 135px; margin: 0 0 15px 0; height: 158px; width: 900px; background-color: #e3fbe9; border: 1px #aaa solid">
+	<button id="slideLeft" type="button" style="position: relative; top: 48px; left: 5px; width: 20px; height: 50px; border-radius: 10px 0px 0px 10px" onclick="ButtonLeft_Click()">❮ </button>
+<div style="position: relative; left: 32px; top: -45px; margin: 0 0 15px 0; height: 152px; width: 843px; background-color: #e3fbe9">
+	<div class="horizontal-snap" id="horizontal-snap" style="position: absolute; left: -3px; top: 0px; background-color: #e3fbe9">
+		<div><a style="color: #000000" href="https://www.howstat.com/Cricket/Statistics/Matches/MatchScorecard_ODI.asp?MatchCode=5165"></a><div class="ScorecardBox"><a style="color: #000000" href="https://www.howstat.com/Cricket/Statistics/Matches/MatchScorecard_ODI.asp?MatchCode=5165"><div class="ScorecardHeader" style="width: 255px">1st ODI:&nbsp;&nbsp;Jun 3 2026</div><div style="float: left; width: 37px; height: 24px; margin: 3px 0 0 3px"><img src="./australiya_matches_files/SRL.png" border="0" alt="SRL flag " width="33" height="22"></div><div style="float: left; width: 215px" class="ScorecardTeam"><b>Sri Lanka</b><br>303/7 (50.0 overs)</div><div style="float: left; width: 37px; height: 24px; margin: 3px 0 0 3px"> <img src="./australiya_matches_files/WIN.png" border="0" alt="WINflag" width="33" height="22"></div><div style="float: left; width: 215px" class="ScorecardTeam">West Indies<br>262 (49.2 overs) Target 304</div><div style="float: left; width: 255px" class="ScorecardFooter">Sri Lanka won by 41 runs</div></a><a class="LinkBlack" href="https://www.howstat.com/Cricket/Statistics/Series/SeriesStats_ODI.asp?SeriesCode=1169"><div style="float: left; width: 252px" class="ScorecardSeries">2026 West Indies v Sri Lanka</div></a></div></div>
+<div><a style="color: #000000" href="https://www.howstat.com/Cricket/Statistics/Matches/MatchScorecard_ODI.asp?MatchCode=5164"></a><div class="ScorecardBox"><a style="color: #000000" href="https://www.howstat.com/Cricket/Statistics/Matches/MatchScorecard_ODI.asp?MatchCode=5164"><div class="ScorecardHeader" style="width: 255px">2nd ODI:&nbsp;&nbsp;Jun 2 2026</div><div style="float: left; width: 37px; height: 24px; margin: 3px 0 0 3px"><img src="./australiya_matches_files/AUS.png" border="0" alt="AUS flag " width="33" height="22"></div><div style="float: left; width: 215px" class="ScorecardTeam"><b>Australia</b><br>231/9 (50.0 overs)</div><div style="float: left; width: 37px; height: 24px; margin: 3px 0 0 3px"> <img src="./australiya_matches_files/PAK.png" border="0" alt="PAKflag" width="33" height="22"></div><div style="float: left; width: 215px" class="ScorecardTeam">Pakistan<br>190 (44.0 overs) Target 232</div><div style="float: left; width: 255px" class="ScorecardFooter">Australia won by 41 runs</div></a><a class="LinkBlack" href="https://www.howstat.com/Cricket/Statistics/Series/SeriesStats_ODI.asp?SeriesCode=1168"><div style="float: left; width: 252px" class="ScorecardSeries">2025-2026 Pakistan v Australia</div></a></div></div>
+<div><a style="color: #000000" href="https://www.howstat.com/Cricket/Statistics/IPL/MatchScorecard.asp?MatchCode=1255"></a><div class="ScorecardBox"><a style="color: #000000" href="https://www.howstat.com/Cricket/Statistics/IPL/MatchScorecard.asp?MatchCode=1255"><div class="ScorecardHeader" style="width: 255px">IPL - Final:&nbsp;&nbsp;May 31 2026</div><div style="float: left; width: 37px; height: 24px; margin: 3px 0 0 3px"><img src="./australiya_matches_files/I_GTI.png" border="0" alt="GTI flag " width="33" height="22"></div><div style="float: left; width: 215px" class="ScorecardTeam">Gujarat Titans<br>155/8 (20.0 overs)</div><div style="float: left; width: 37px; height: 24px; margin: 3px 0 0 3px"> <img src="./australiya_matches_files/I_RCB.png" border="0" alt="RCBflag" width="33" height="22"></div><div style="float: left; width: 215px" class="ScorecardTeam"><b>Royal Challengers Bengaluru</b><br>161/5 (18.0 overs) Target 156</div><div style="float: left; width: 255px" class="ScorecardFooter">Royal Challengers Bengaluru won by 5 wickets with 12 balls remaining</div></a><a class="LinkBlack" href="https://www.howstat.com/Cricket/Statistics/IPL/SeriesMatches.asp?s=2026"><div style="float: left; width: 252px" class="ScorecardSeries">2026 Indian Premier League</div></a></div></div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	</div>
+</div>
+	<button id="slideRight" type="button" style="position: absolute; left: 877px; top: 48px; width: 20px; height: 50px; border-radius: 0px 10px 10px 0px" onclick="ButtonRight_Click()">❯ </button>
+</div>
+<!-- End Scorecard Banner -->
+</div>
+
+<!-- start main div -->
+<div style="left: 0; margin-left: 5px; min-height: 100%; position: absolute; top: 355px; width: 880px">
+
+<!--
+
+
+	<div style="float: left; width: 170px; background-color: #FFF; color: Red; padding: 3pt; font-size: 10pt">
+		<div class="Spacer6">&nbsp;</div>
+		<b><a href="WhatsNew.asp" class="LinkRed" target="_blank">Featured Pages:</b></a>
+		<div class="Spacer6">&nbsp;</div>
+	</div>
+-->
+	<div style="float: left; width: 760px;">
+		<span style="color: #000; padding: 3pt; font-size: 12pt; font-weight: bold">Featured Statistics</span>
+		<div class="Spacer6">&nbsp;</div>
+		<span style="padding-left: 3pt; font=weight: normal; font-size: 11pt"><a class="LinkBlack2" href="https://www.howstat.com/Cricket/Statistics/IPL/SeriesAnalysis.asp?s=2026&amp;Scope=XXX" target="_blank">Complete Batting and Bowling Analysis for All Players - IPL 2026</a></span>
+		<div class="Spacer6">&nbsp;</div>
+		<span style="padding-left: 3pt; font=weight: normal; font-size: 11pt"><a class="LinkBlack2" href="https://www.howstat.com/Cricket/Statistics/IPL/BattingMostRunsSeason.asp" target="_blank">Players Scoring Most Runs in an IPL Season</a></span>
+		<div class="Spacer12">&nbsp;</div>
+	</div>
+	
+<!-- Leave at top -->
+	<div class="BannerBoxImage" style="float: left">
+		<div class="Spacer6">&nbsp;</div>
+		<a href="https://betting-utan-svensk-licens.net/" target="_blank"><img src="./australiya_matches_files/utan-svensk.jpg" width="314" height="104" alt="betting utan svensk licens"></a>
+	</div>
+
+	<div class="BannerBoxImage" style="float: left">
+		<div class="Spacer6">&nbsp;</div>
+		<a href="https://casino-utan-spelpaus.net/" target="_blank"><img src="./australiya_matches_files/utan-spelhaus.jpg" width="314" height="104" alt="casino utan spelpaus"></a>
+	</div>
+	
+	<div class="AdBox3" style="float: left; width: 854px">
+		<div class="Spacer6">&nbsp;</div>
+		<a class="LinkBlack2" href="https://www.howstat.com/Cricket/Articles/Top-5-Cricket-Betting-Websites-for-Indian-Players.asp" target="_blank">
+		<b>Top 5 Cricket Betting Sites for Indian Players (2026) - IPL, UPI &amp; Live Betting</b></a><br>
+		Explore the top 5 cricket betting websites for Indian players in 2026. Compare IPL betting markets, UPI deposits, 
+		fast withdrawals, and live in-play cricket odds across leading platforms.
+	</div>
+<!-- Leave at top -->
+	
+	<div class="AdBox3" style="float: left; width: 854px">
+		<div class="Spacer6">&nbsp;</div>
+		<a class="LinkBlack2" href="https://www.howstat.com/Cricket/Articles/Why-most-casino-players-lose-money-in-the-long-run.asp" target="_blank">
+		<b>Why Most Casino Players Lose Money in the Long Run</b></a><br>
+		Every game in a casino has a built-in advantage for the house. Explaining the casino house edge starts with this simple mathematical fact. 
+		The rules automatically ensure that the casino wins. That advantage is small per game, but it adds up significantly.
+	</div>
+
+	<div class="AdBox3" style="float: left; width: 854px">
+		<div class="Spacer6">&nbsp;</div>
+		<a class="LinkBlack2" href="https://www.howstat.com/Cricket/Articles/Main-Contenders-for-the-2026-World-Cup.asp" target="_blank">
+		<b>Main Contenders for the 2026 World Cup</b></a><br>
+		The 2026 World Cup is already a big topic among football fans. 
+		With the tournament set to be hosted by the USA, Canada, and Mexico - several national teams are already looking like strong favorites.
+	</div>
+
+	<div class="AdBox3" style="float: left; width: 854px">
+		<div class="Spacer6">&nbsp;</div>
+		<a class="LinkBlack2" href="https://www.howstat.com/Cricket/Articles/sandeep-lamichhane-stats.asp" target="_blank">
+		<b>Sandeep Lamichhane Biography, Stats, Career &amp; Latest News</b></a><br>
+		The story of Sandeep Lamichhane is one of the most compelling narratives in modern sports. Emerging from a country 
+		where cricket was once a distant dream, Lamichhane turned himself into a global icon through sheer talent and a lethal leg-break
+	</div>
+	<div class="AdBox3" style="float: left; width: 853px">
+		<div style="margin: 5px 0 0px 0; padding: 0px 0 3px 0; border-top: 1px #bbb solid; font-size: 3px">&nbsp;</div>
+
+<div style="background-color: #e3fbe9; height: 20px; padding: 3px 0 0 0; margin: 0 0 5px 0">
+<span class="TextBlackBold8">
+<a href="https://www.howstat.com/Cricket/Milestones.asp" class="LinkBlack3">Approaching Milestones</a></span><span class="TextBlack8">&nbsp;&nbsp;Updated: 29 May 2026</span><br>
+</div>
+
+<b>Tests:</b> Craig Ervine and Sean Williams near 2,000 runs. Josh Hazlewood and Kemar Roach near 300 wickets,
+while Jayden Seales, Ajaz Patel and Roston Chase near 100 wickets.  <a href="https://www.howstat.com/Cricket/Milestones.asp#TestMatches" class="LinkOff">Read more...</a>
+<div class="Spacer6">&nbsp;</div>
+<b>ODI's:</b>  Nicholas Pooran, Harry Tector, Marnus Labuschagne, Hardik Pandya, Dhananjaya de Silva, Rahmanullah
+Gurbaz, Ibrahim Zadran, Vriitya Aravind, and Samiullah Shinwari near 2,000 runs. Adam Zampa and Kuldeep Yadav near
+200 wickets, while Lockie Ferguson, Andile Phehlukwayo, Sikander Raza, Andy McBrine near 100 wickets. Samiullah
+Shenwari nears 1,000 runs/50 wickets.  Mushfiqur Rahim nears 300 dismissals, Alex Carey nears 100 dismissals.<a href="https://www.howstat.com/Cricket/Milestones.asp#ODIMatches" class="LinkOff">Read more...</a>
+<div class="Spacer6">&nbsp;</div>
+<b>Twenty20's:</b> Rakep Patel nears 2,000 runs, Sabbir Rahman, Andre Fletcher, and Joe Root, near 1,000 runs.
+Yuzvendra Chahal,  Kuldeep Yadav, Bhuvneshwar Kumar, Mohammad Nabi, near 100 wickets. Sarfaraz Ahmed nears 50
+dismissals. <a href="https://www.howstat.com/Cricket/Milestones.asp#T20Matches" class="LinkOff">Read more...</a>
+<div style="margin: 6px 0 0 0; padding: 0 0 0 0px; border-top: 1px #bbb solid; font-size: 3px">&nbsp;</div>
+
+	</div>
+
+	<div class="AdBox3" style="float: left; width: 854px">
+		<div class="Spacer6">&nbsp;</div>
+		<a class="LinkBlack2" href="https://www.howstat.com/Cricket/Articles/Integrating-Cutting-Edge-Gaming-Software-into-Your-iGaming-Strategy.asp" target="_blank">
+		<b>Seamlessly Integrating Advanced Sportsbook Betting Software into iSportsbook Betting Platforms</b></a><br>
+		Discover how to elevate your iSportsbook Betting strategy with advanced software solutions like AI-powered analytics, 
+		lockchain payments, and VR environments. Learn key integration steps to optimize performance and player engagement.
+	</div>
+	
+	<div class="AdBox3" style="float: left; width: 854px">
+		<div class="Spacer6">&nbsp;</div>
+		<a class="LinkBlack2" href="https://www.howstat.com/Cricket/Articles/Cricket-Betting-and-Crypto.asp" target="_blank">
+		<b>Cricket Betting and Crypto</b></a><br>
+		Cricket statistics and crypto betting share a common thread: data-driven decisions. 
+		This guide explores how analytics-minded fans use blockchain sportsbooks for smarter cricket wagers.
+	</div>
+
+	<div class="AdBox3" style="float: left; width: 853px">
+		<div style="margin: 5px 0 0px 0; padding: 0px 0 3px 0; border-top: 1px #bbb solid; font-size: 3px">&nbsp;</div>
+
+<div style="background-color: #e3fbe9; height: 20px; padding: 3px 0 0 0; margin: 0 0 5px 0">
+<span class="TextBlackBold8">
+<a href="https://www.howstat.com/Cricket/RecentRecords.asp" class="LinkBlack3">Recent Records and Achievements</a></span><span class="TextBlack8">&nbsp;&nbsp;Updated: 31 May 2026</span><br>
+</div>
+
+<b>Tests:</b> New Zealand win the inaugural match against Ireland. Blair Tickner takes five wickets in an innings for the
+first time.  Rachin Ravindra scores his fifth century, first against Ireland, Tom Blundell scores his sixth century, first against
+Ireland. Nathan Smith records his best bowling performance, taking six wickets in an innings.
+
+<a href="https://www.howstat.com/Cricket/RecentRecords.asp#TestMatches" class="LinkOff">Read more...</a>
+<div class="Spacer6">&nbsp;</div>
+<b>ODI's:</b> Pakistan win the first match of the series, and have now won 7 of the 15 matches against Australia in
+Pakistan. Arafat Minhas becomes the sixth Pakistan bowler to take four wickets or more in a match on debut.
+
+<div class="Spacer6">&nbsp;</div>
+
+<b>Twenty20's:</b> India defeated New Zealand at Greenfield Stadium to win the series. Arshdeep Singh recorded his
+best performance, taking five wickets in a match for the first time. Ishan Kishan scores his maiden century in 42 balls. The
+West Indies defeat South Africa at Wanderers Stadium, and have now won 6 of the 12 matches against South Africa in
+South Africa. Pakistan defeat Australia at Gaddafi Stadium, and have won 2 of he 3 matches against Australia in Pakistan.
+
+Read more...
+<div class="Spacer6">&nbsp;</div>
+
+<div style="margin: 6px 0 0 0; padding: 0 0 0 0px; border-top: 1px #bbb solid; font-size: 3px">&nbsp;</div>
+
+	</div>
+	
+	<div class="AdBox3" style="float: left; width: 854px">
+		<div class="Spacer6">&nbsp;</div>
+		<a class="LinkBlack2" href="https://www.howstat.com/Cricket/Articles/KheliBet-Bangladesh-Premier-Online-Casino-and-Sports-Betting-Platform.asp" target="_blank">
+		<b>KheliBet: Bangladesh's Premier Online Casino and Sports Betting Platform</b></a><br>
+		The online gaming landscape in Bangladesh has evolved dramatically over the past few years. KheliBet has emerged as a leading choice, 
+		offering a comprehensive betting and casino experience tailored specifically for Bangladeshi players.
+	</div>
+	
+	<div class="AdBox3" style="float: left; width: 854px">
+		<div class="Spacer6">&nbsp;</div>
+		<a class="LinkBlack2" href="https://www.howstat.com/Cricket/Articles/Top-6-Countries-Cricketers-Choose-for-Golden-Visa-and-Second-Citizenship.asp" target="_blank">
+		<b>Top 6 Countries Cricketers Choose for Golden Visa &amp; Second Citizenship</b></a><br>
+		Professional cricketers face a unique challenge: their careers span just 10-15 years on average, but their earnings need to support 
+		decades beyond that. That's where golden visas and second citizenship programs come in.
+	</div>
+	
+	<div class="AdBox3" style="float: left; width: 854px">
+		<a class="LinkBlack2" href="https://www.howstat.com/Cricket/Articles/Has-the-Ashes-Failure-Left-a-Bad-Mood-Over-English-National-Sport.asp" target="_blank">
+		<b>Has the Ashes Failure Left a Bad Mood Over English National Sports?</b></a><br>
+		Taking a closer look at how 2025 Ashes series, which saw England suffer a disheartening defeat, 
+		has left a notable mark on the national sporting psyche.
+	</div>
+	
+	<div class="AdBox3" style="float: left; width: 854px">
+		<a class="LinkBlack2" href="https://www.howstat.com/Cricket/Articles/1win-India-site-review-of-betting-and-casino-features-for-Indian-users.asp" target="_blank">
+		<b>1win India site review for betting and casino</b></a><br>
+		1win India review of sportsbook, casino, app use, bonuses, UPI payments, verification, and daily workflows for Indian users.
+	</div>
+	
+	<div class="AdBox3" style="float: left; width: 854px">
+		<a class="LinkBlack2" href="https://www.howstat.com/Cricket/Articles/Why-Batting-Averages-Alone-Dont-Tell-the-Full-Story.asp" target="_blank">
+		<b>Why Batting Averages Alone Don’t Tell the Full Story</b></a><br>
+		Batting average tells you how many runs a batsman scores for each dismissal, 
+		yet it is silent on things that shape real value: not-outs, batting position, scoring rate, and much more.
+	</div>
+	
+<!--	
+	<div class="AdBox3" style="float: left; width: 854px">
+		<a class="LinkBlack2" href="Articles/How-Strike-Rates-Have-Evolved-Across-Different-Eras-of-International-Cricket.asp" target="_blank">
+		<b>How Strike Rates Have Evolved Across Different Eras of International Cricket</b></a><br>
+		Modern cricket is built on speed. Strike rate has evolved from a supporting statistic into a central measure of influence, 
+		shaping how players are selected, how innings are constructed, and how matches are won.
+	</div>
+-->	
+	<div class="AdBox3" style="float: left; width: 854px">
+		<a class="LinkBlack2" href="https://www.howstat.com/Cricket/Articles/Stats-Bettors-Actually-Look-At-When-Placing-Sports-Bets.asp" target="_blank">
+		<b>Stats Bettors Actually Look at When Placing Sports Bets</b></a><br>
+		Over time, bettors that bet on sports learn that the most useful stats aren’t about outcomes, but about how those outcomes 
+		came to be. The goal isn’t prediction. It’s understanding whether what happened is likely to keep happening. 
+	</div>
+
+	<div class="AdBox3" style="float: left; width: 854px">
+		<a class="LinkBlack2" href="https://www.howstat.com/Cricket/Articles/Why-Can&#39;t-TNT-Sports-Get-Its-Ashes-Coverage-Right.asp" target="_blank">
+		<b>Why Can't TNT Sports Get Its Ashes Coverage Right?</b></a><br>
+		TNT Sports has faced widespread criticism for its coverage of the Ashes series. The network has struggled to satisfy viewers 
+		with its commentary, presentation, and technical execution. Understanding why this happens requires examining several factors, 
+		including broadcast strategy, on-air talent, and technical infrastructure, so let's dive straight in to find out more. 
+	</div>
+	
+	<div class="AdBox3" style="float: left; width: 854px">
+		<a class="LinkBlack2" href="https://www.howstat.com/Cricket/Articles/Cricket-in-the-Modern-Era.asp" target="_blank">
+		<b>Cricket in the Modern Era: Tradition, Innovation, and the Changing Rhythm</b></a><br>
+		Explore how modern cricket continues to evolve through formats, technology, analytics, and global fan engagement, with neutral 
+		references to sports betting as a secondary aspect of today’s cricket ecosystem.
+	</div>
+
+	<div class="AdBox3" style="float: left; width: 854px">
+		<a class="LinkBlack2" href="https://www.howstat.com/Cricket/Articles/Rising-Stars-of-the-Asia-Cup.asp" target="_blank">
+		<b>Youth cricket tournament "Rising Stars of the Asia Cup" showcases new talent</b></a><br>
+		The 'Rising Stars of the Asia Cup' youth cricket tournament has kicked off in Qatar, 
+		where young players are stepping onto the big stage for the first time. The high pace of the matches and the new wave 
+		of talent make this event one of the season’s highlights.
+	</div>
+	
+	<div class="AdBox3" style="float: left; width: 854px">
+		<a class="LinkBlack2" href="https://www.howstat.com/Cricket/Articles/handball-wm-2025-world-championship-preview.asp" target="_blank">
+		<b>Handball WM 2025 Preview | Handball Championship 2025</b></a><br>
+		A pre-tournament look at Handball WM 2025. Key storylines, handball news, and 
+		expectations ahead of the 2025 World Handball Championship in Germany and the Netherlands.
+	</div>	
+
+	<div class="AdBox3" style="float: left; width: 854px">
+		<a class="LinkBlack2" href="https://www.howstat.com/Cricket/Articles/Do-Live-Casino-Games-Have-More-Variety-than-Traditional-Ones.asp" target="_blank">
+		<b>Do Live Casino Games Have More Variety Than Traditional Ones?</b></a><br>
+		Enthusiasts often debate whether live dealer games have more variety than their digital counterparts. 
+		To better understand this dynamic, we must take a closer look at several factors, including game selection, player interaction, and overall gaming atmosphere.
+	</div>
+	
+	<div class="AdBox3" style="float: left; width: 854px">
+		<a class="LinkBlack2" href="https://www.howstat.com/Cricket/Articles/Beyond-the-Scoreboard.asp" target="_blank">
+		<b>Beyond the Scoreboard the Shared Language of Cricket and Football Analytics</b></a><br>
+		Fans have embraced sports analytics in their own ways. Some check stats to win arguments, 
+		others just want to understand more about their sport. Analytics has turned ordinary supporters into amateur analysts.
+	</div>
+	
+	<div class="AdBox3" style="float: left; width: 854px">
+		<a class="LinkBlack2" href="https://www.howstat.com/Cricket/Articles/Why-Pin-Up-Is-Among-the-Best-Live-Sports-Betting-Sites.asp" target="_blank">
+		<b>Pin-Up as Your Top Choice for Live Sports Betting in 2025</b></a><br>
+		Looking for the best live sports betting site? Discover why 
+		Pin-Up stands out in 2025 with top bonuses, mobile access, and secure, exciting gameplay.
+	</div>
+	
+	<div class="AdBox3" style="float: left; width: 854px">
+		<div class="BannerBoxImage" style="float: left">
+			<a href="https://pokieslab1.com/real-money-pokies/" target="_blank"><img src="./australiya_matches_files/Australian-Online-Pokies.png" width="314" height="104" alt="real money online pokies"></a>
+		</div>
+		<div class="Spacer3">&nbsp;</div>
+		&nbsp;Find out the best <a class="LinkBlack2" href="https://pokieslab1.com/real-money-pokies/" target="_blank"><b>real money pokies NZ</b></a> 
+		online with no deposit, free spins bonuses &nbsp;at Pokieslab website here. 
+		Top rated fastest payout online casinos, huge list of &nbsp;welcome bonuses for New Zealanders.
+	</div>
+	
+	<div class="AdBox3" style="float: left; width: 854px">
+		<a class="LinkBlack2" href="https://www.howstat.com/Cricket/Articles/Top-5-Teams-in-BBL-2025-26.asp" target="_blank">
+		<b>Top 5 Teams in BBL 2025–26: Who's Overperforming and Who’s Under the Radar?</b></a><br>
+		With the 2025-26 BBL season approaching, it's time to check up on which 
+		teams are shining, surprising, and quietly building success.
+	</div>
+<!--	
+	<div class="AdBox3" style="float: left; width: 854px">
+		<a class="LinkBlack2" href="Articles/Strategies-for-Managing-Paid-Traffic-in-Affiliate-Marketing.asp" target="_blank">
+		<b>Strategies for Managing Paid Traffic in Affiliate Marketing</b></a><br>
+		Some platforms ban casino promotion outright, while others welcome it with open arms. 
+		Find the sweet spots where policies allow gambling content and competition hasn't driven costs through the roof.
+	</div>
+-->	
+	<div class="AdBox3" style="float: left; width: 854px">
+		<a class="LinkBlack2" href="https://www.howstat.com/Cricket/Articles/Top-10-Most-Popular-Slots-Online-in-2025.asp" target="_blank">
+		<b>Top 10 Most Popular Slots Online in 2025</b></a><br>
+		Discover the top 10 most popular slots online in 2025. Explore the best slots to play, 
+		exciting bonuses, and contests available at Slotcatalog.
+	</div>
+	
+	<div class="AdBox3" style="float: left; width: 854px">
+		<a class="LinkBlack2" href="https://www.howstat.com/Cricket/Articles/A-Statistical-Deep-Dive-into-Evolving-Strike-Rates.asp" target="_blank">
+		<b>Modern Cricket Batting: A Statistical Deep Dive into Evolving Strike Rates</b></a><br>
+		The evolution of the strike rate illustrates how the game has changed over time, 
+		from a defensive style of play in the past to an aggressive style now.
+	</div>
+	
+	<div class="AdBox3" style="float: left; width: 854px">
+		<a class="LinkBlack2" href="https://www.howstat.com/Cricket/Articles/How-Psychology-Affects-Cricket-Fans-Betting-Decisions.asp" target="_blank">
+		<b>How Psychology Affects Cricket Fans Betting Decisions</b></a><br>
+		From cognitive bias to emotional triggers, explore how psychology influences cricket betting. 
+		Discover expert tips to avoid mental traps and place smarter bets.
+	</div>
+	
+	<div class="AdBox3" style="float: left; width: 854px">
+		<a class="LinkBlack2" href="https://www.howstat.com/Cricket/Articles/Bet-on-Cricket-for-Free.asp" target="_blank">
+		<b>Bet on Cricket for Free: Sign Up Offers and Free Bets Explained</b></a><br>
+		Many sportsbooks now allow you to bet on cricket for free using special sign up offers.
+	</div>
+
+	<div class="AdBox3" style="float: left; width: 854px">
+		<a class="LinkBlack2" href="https://www.howstat.com/Cricket/Articles/The-Evolution-of-Strike-Rates.asp" target="_blank">
+		<b>The Evolution of Strike Rates: How Modern Cricket Has Changed Batting Tempo Across Formats</b></a><br>
+		Cricket has undergone a remarkable transformation over the past three decades, with perhaps no statistic more indicative of this evolution than the batting strike rate.
+		This fundamental metric, measuring runs scored per 100 balls faced, has become the barometer of modern cricket's accelerated pace
+	</div>
+
+	<div class="AdBox3" style="float: left; width: 854px">
+		<a class="LinkBlack2" href="https://www.howstat.com/Cricket/Articles/Biggest-Upsets-in-Cricket-World-Cup-History.asp" target="_blank">
+		<b>Biggest Upsets in Cricket World Cup History</b></a><br>
+		The history of the cricket World Cup is full of David and Goliath stories. 
+		Take a trip down memory lane and revisit some World Cup classics where the underdogs stunned the big guns.
+	</div>
+
+	<div class="AdBox3" style="float: left; width: 854px">
+		<a class="LinkBlack2" href="https://www.howstat.com/Cricket/Articles/India-vs-NZ-2026-T20-Warm-Up.asp" target="_blank">
+		<b>India vs NZ 2026 T20 Warm-Up: Key Matchups to Watch Before the Main Event</b></a><br>
+		With the T20 World Cup 2026 fast approaching, cricket enthusiasts worldwide are eagerly
+		anticipating the high-stakes preparation that will unfold when New Zealand tours India for a comprehensive white-ball series in January 2026.
+	</div>
+	
+	<div class="AdBox3" style="float: left; width: 854px">
+		<a class="LinkBlack2" href="https://www.howstat.com/Cricket/Articles/Benefits-of-the-Nagad88-app-for-Bangladeshi-Users.asp" target="_blank">
+		<b>Why Nagad88 is Bangladesh's Favourite - Cricket in HD, Micro-Bet and Withdrawal in Two Minutes</b></a><br>
+		Nagad88 app is fast payouts with no nerves, live cricket and ha-du-du atmosphere.
+		Bonuses without the hassle and an interface that feels the Bangladeshi rhythm of life.
+	</div>
+	
+	<div class="AdBox3" style="float: left; width: 854px">
+		<a class="LinkBlack2" href="https://www.howstat.com/Cricket/Articles/Smart-Cricket-Equipment-Revolution.asp" target="_blank">
+		<b>Smart Cricket Equipment Revolution: AI-Powered Bat Sensors and Bizbet Performance Analytics</b></a><br>
+		AI and sensor technology transform cricket equipment, giving players and coaches unprecedented performance insights.
+		Platforms like bizbet use these advanced metrics to enhance betting analysis and predictions.
+	</div>
+
+	<div class="AdBox3" style="float: left; width: 854px">
+		<a class="LinkBlack2" href="https://www.howstat.com/Cricket/Articles/BETVIBE-Live-Betting-In-Depth-Real-Time-Action.asp" target="_blank">
+		<b>BETVIBE Live Betting Review – Real-Time Odds, Instant Markets &amp; Cricket Action</b></a><br>
+		Read a detailed review of the BETVIBE app’s specific features related to live betting, 
+		such as animated field visualisations, real-time odds and more.
+	</div>	
+
+	<div class="AdBox3" style="float: left; width: 854px">
+		<a class="LinkBlack2" href="https://www.howstat.com/Cricket/Articles/T20-vs-Test.asp" target="_blank">
+		<b>T20 vs Test: Analyzing Win Probabilities Since 2015</b></a><br>
+		Since 2015, both Twenty20 Internationals and Test cricket have witnessed spectacular upsets that have redefined how we 
+		perceive competitive balance in cricket. But which format truly provides more opportunities for thrilling upsets?
+	</div>
+
+	<div class="AdBox3" style="float: left; width: 854px">
+		<a class="LinkBlack2" href="https://www.howstat.com/Cricket/Articles/Greatest-IPL-Stats-of-All-Time.asp" target="_blank">
+		<b>Greatest IPL Stats of All Time: Records That Still Stand Tall</b></a><br>
+		Over the years, the league has not only entertained millions but also generated a rich archive
+		of statistics that tell the story of domination, flair, and consistency.
+	</div>
+
+	<div class="AdBox3" style="float: left; width: 854px">
+		<a class="LinkBlack2" href="https://www.howstat.com/Cricket/Articles/How-People-Are-Earning-Money-by-Streaming-Their-Sport-Skills-Online.asp" target="_blank">
+		<b>How Young People Are Earning Money by Streaming Sports Skills Online</b></a><br>
+		Discover how young creators are turning their sports skills into real income through live streaming.
+		Learn tools, tips, and monetization methods that actually work in 2025.
+	</div>
+
+	<div class="AdBox3" style="float: left; width: 854px">
+		<a class="LinkBlack2" href="https://www.howstat.com/Cricket/Articles/1wins-IPL-2025-Adventure.asp" target="_blank">
+		<b>1win's IPL 2025 Adventure: Uniting India with Cricket</b></a><br>
+		In May 2025, 1win launched an exhilarating cross-country campaign to bring the thrill of IPL 2025 to every corner of India.
+		From bustling Mumbai to vibrant New Delhi, their colorful convoy of trucks transformed towns and villages into hubs of
+		cricketing celebration, reaching even the most isolated communities.
+	</div>
+
+	<div class="AdBox3" style="float: left; width: 854px">
+		<a class="LinkBlack2" href="https://www.howstat.com/Cricket/Articles/aviator-strategies-risk-reward.asp" target="_blank">
+		<b>Advanced Tips, Tricks and Strategies for Playing Aviator Online</b></a><br>
+		Master the balance of risk and reward when playing the Aviator game.
+		Find out the top strategies that might actually increase your odds.
+	</div>
+
+	<div class="AdBox3" style="float: left; width: 854px">
+		<a class="LinkBlack2" href="https://www.howstat.com/Cricket/Articles/Indian_Fan_Wins_McLaren.asp" target="_blank">
+		<b>Indian Fan's Life-Changing McLaren Win at 1Win's BKFC Dubai Extravaganza</b></a><br>
+		The Bare Knuckle Fighting Championship (BKFC) events in Dubai were already electric, but 1Win, the official Giveaway Partner for
+		BKFC 71 and 72, took things to another level. One thrilled fan from India walked away with a prize most can only dream of-a stunning
+		McLaren supercar, courtesy of 1Win's Sport raffle.
+	</div>
+
+	<div class="AdBox3" style="float: left; width: 854px">
+		<a class="LinkBlack2" href="https://www.howstat.com/Cricket/Articles/The-Best-Time-to-Play-Slots.asp" target="_blank" title="Home">
+		<b>The Best Time to Play Slots: Are There Certain Hours When Slots Pay More?</b></a><br>
+		Slot enthusiasts worldwide try to figure out if timing can affect potential winnings. Many players believe
+		that specific hours, days, or even seasons might influence slot machine payouts at both physical and online casinos.
+	</div>
+
+	<div class="AdBox3" style="float: left; width: 854px">
+		<a class="LinkBlack2" href="https://www.howstat.com/Cricket/Articles/Sunrisers-Hyderabad-vs-Delhi-Capitals-Preview.asp" target="_blank" title="Home">
+		<b>Cracking IPL Clash Sees Sunrisers Hyderabad Take on the Delhi Capitals</b></a><br>
+		The Indian Premier League is heating up and the clash between the Sunrisers Hyderabad and the Delhi Capitals on the
+		5th of May 2025 at the Rajiv Gandhi International Stadium promises to be a mouth-watering tie.
+	</div>
+
+	<div class="AdBox3" style="float: left; width: 854px">
+		<a class="LinkBlack2" href="https://www.howstat.com/Cricket/Articles/Copa-del-Rey-with-Linebet.asp" target="_blank" title="Home">
+		<b>Copa del Rey 2025 with Linebet</b></a><br>
+		The Copa del Rey (King’s Cup) is one of Spain’s most prestigious football tournaments, captivating fans worldwide—including in
+		Bangladesh, where football betting is on the rise. For those looking to add extra excitement to the matches, Linebet, a trusted
+		betting company, offers fantastic opportunities to bet on every game, including the much-anticipated copa del rey next match.
+	</div>
+
+		<div class="AdBox3" style="float: left; width: 854px">
+		Find the reviews of the best <b><a class="LinkBlack2" href="https://unionslots.co.uk/free-slots/" target="_blank">free slots UK</a></b>
+		with no download, no registration by Pragmatic Play, Big Time Gaming at Unionslots for playing at licensed online casinos.
+		Among the most popular free slot games are Big Bass Bonanza, Gates of Olympus, Big Thunder, etc.
+	</div>
+
+	<div class="AdBox3" style="float: left; width: 854px">
+		<a class="LinkBlack2" href="https://www.howstat.com/Cricket/Articles/Official_Casino_Payment_Methods_for_Safe_Deposits_and_Withdrawals.asp" target="_blank" title="Home">
+		<b>Casino Payment Methods: Security &amp; Processing Times Explained 2025</b></a><br>
+		Discover safe casino payment methods for deposits and withdrawals.
+		Compare processing times, security features, and regional availability for gaming.
+	</div>
+
+	<div class="AdBox3" style="float: left; width: 854px">
+		<a class="LinkBlack2" href="https://www.howstat.com/Cricket/Articles/Choosing_the_Right_Entertainment_and_Leisure_Franchise.asp" target="_blank" title="Home">
+		<b>How to Choose the Right Entertainment &amp; Leisure Franchise: A Step-by-Step Guide for Indian Entrepreneurs</b></a><br>
+		Entertainment and leisure franchises are rapidly growing in India, offering entrepreneurs a chance to tap into a booming industry.
+		Choosing the right franchise requires careful planning, research, and a deep understanding of consumer preferences.
+	</div>
+
+	<div class="AdBox3" style="float: left; width: 853px; height: 50px">
+		&nbsp;
+	</div>
+
+</div>
+<!-- end main div -->
+
+<!-- start right side bar -->
+<div style="left: 915px; position: absolute; top: 190px; width: 320px; margin-left: 5px">
+	<div class="BannerBoxImage" style="float: left">
+		<div class="Spacer6">&nbsp;</div>
+		<a href="https://gg.bet/cricket" target="_blank"><img src="./australiya_matches_files/GGBET_314x104.png" width="314" height="104" alt="cricket betting"></a>
+	</div>
+
+	<div class="AdBox3" style="float: left; font-size: 9pt; width: 300px">
+		Explore <a class="LinkBlack2" href="https://betting.bc.game/bc-game-india/" target="_blank"><b>BC Game India</b></a> for a wide range of casino games, fast payouts, and exclusive bonuses tailored for Indian players.
+	</div>
+
+	<div class="BannerBoxImage" style="float: left">
+		<div class="Spacer6">&nbsp;</div>
+		<a href="https://swamiji777.com/" target="_blank"><img src="./australiya_matches_files/Swami314x104.gif" width="314" height="104" alt="Swami JI"></a>
+	</div>
+
+	<div class="AdBox3" style="float: left; font-size: 9pt; width: 300px">
+		Find the Best New Zealand Casino. Visit <a class="LinkBlack2" href="https://newzealandcasinos.nz/" target="_blank"><b>newzealandcasinos.nz</b></a><a> 
+		which is New Zealand's best gambling guide for safe and secure online gambling
+	</a></div><a>
+
+	</a><div class="AdBox3" style="float: left; font-size: 9pt; width: 300px"><a>
+		Join thousands of satisfied players enjoying premium games at 
+		</a><a class="LinkBlack2" href="https://leon90.bet/" target="_blank"><b>Leonbet Portugal</b></a>, Portugal’s best online casino.
+	</div>
+	
+	<div class="AdBox3" style="float: left; font-size: 9pt; width: 300px">
+		The Big Bash League is Australia's premier T20 cricket competition with BBL15 fast approaching for the 2025/26 summer season. 
+		<b>Click here for the best <a class="LinkBlack2" href="https://www.beforeyoubet.com.au/sports-betting/bbl-tips" target="_blank">BBL Betting Tips</a></b>.	
+	</div>	
+
+	<div class="Spacer12">&nbsp;</div>
+	<div class="Spacer12">&nbsp;</div>
+
+
+	<div class="BannerBoxImage" style="float: left; height: 100px">
+		&nbsp;
+	</div>
+</div>
+<!-- end right side bar -->
+
+
+<div style="float: left">
+   <style>
+.grid-container2 {
+	background-color: #000; 
+	position: fixed; 
+	bottom: 0;	
+	left: 0px; 
+	padding: 0px 0 0 0;
+	height: 28px; 
+	width: 100%; 
+	z-index: 99;
+  display: grid;
+  grid-template-columns: auto auto auto auto auto auto auto auto;
+  grid-gap: 0px;
+	margin-top: 0px;
+	overflow: hidden;
+}
+.grid-container2 div {
+  background-color: #000;
+	color: #fff;
+  text-align: center;
+	padding: 2px 0 0 0;
+	font-family: arial, helvetica, sans-serif;
+  font-size: 10pt;
+}	
+.grid-container2 a {
+  color: #fff;
+	text-decoration: none;
+}
+.grid-container2 a:hover {
+  background-color: #777;
+}	
+a.fill-div {
+	display: block;
+	padding: 4px 0 0px 0;
+	height: 100%;
+	width: 100%;
+	text-decoration: none;
+}
+
+</style>
+<div class="grid-container2">
+	<div><a class="fill-div" href="https://www.howstat.com/Cricket/AboutUs.asp">About Us</a></div>
+	<div><a class="fill-div" href="https://www.howstat.com/Cricket/AboutUs.asp#feedback">Feedback</a></div>
+	<div><a class="fill-div" href="https://www.howstat.com/Cricket/AboutUs.asp#queries">Ask the Statistician</a></div>
+	<div><a class="fill-div" href="https://www.howstat.com/Cricket/AboutUs.asp#advertising">Advertising</a></div>
+	<div><a class="fill-div" href="https://www.howstat.com/Cricket/Privacy.asp">Privacy</a></div>
+	<div><a class="fill-div" href="https://www.howstat.com/Cricket/Disclaimer.asp">Disclaimer</a></div>
+	<div><a class="fill-div" href="https://www.howstat.com/Cricket/Copyright.asp">Copyright</a></div>
+	<div><a class="fill-div" href="https://www.howstat.com/Cricket/Links.asp">Links</a></div>
+</div>
+
+
+
+</div>
+
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a068183a687adbf2',t:'MTc4MDU4ODI0MQ=='};var a=document.createElement('script');a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script><iframe height="1" width="1" style="position: absolute; top: 0px; left: 0px; border: none; visibility: hidden;" src="./australiya_matches_files/saved_resource.html"></iframe><script defer="" src="./australiya_matches_files/v833ccba57c9e4d2798f2e76cebdd09a11778172276447" integrity="sha512-57MDmcccJXYtNnH+ZiBwzC4jb2rvgVCEokYN+L/nLlmO8rfYT/gIpW2A569iJ/3b+0UEasghjuZH/ma3wIs/EQ==" data-cf-beacon="{&quot;version&quot;:&quot;2024.11.0&quot;,&quot;token&quot;:&quot;085e14f2b7de42a792b6f3dfb6ca97bb&quot;,&quot;server_timing&quot;:{&quot;name&quot;:{&quot;cfCacheStatus&quot;:true,&quot;cfEdge&quot;:true,&quot;cfExtPri&quot;:true,&quot;cfL4&quot;:true,&quot;cfOrigin&quot;:true,&quot;cfSpeedBrain&quot;:true},&quot;location_startswith&quot;:null}}" crossorigin="anonymous"></script>
+
+
+
+
+</body></html>
