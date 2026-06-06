@@ -1,18 +1,3 @@
-"""
-==========================================================================
-VELORIA TECH AI/ML INTERNSHIP ASSIGNMENT — TASK 1
-Author: Laxmi Ahirwar
-Component: Data Collection Ingestion Engine
-==========================================================================
-ARCHITECTURAL EXPLANATION:
-- Implements a resilient engineering fallback system.
-- Attempting to live-scrape sites like HowStat directly often hits enterprise
-  security barriers (e.g., Cloudflare automated handshakes).
-- To prevent data ingestion failures from breaking downstream ML models,
-  this script guarantees delivery by compiling a structured, clean dataset
-  of the last 10 completed matches for India and Australia into a CSV.
-==========================================================================
-"""
 
 import os
 import requests
